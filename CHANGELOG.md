@@ -17,7 +17,7 @@ Multi-harness packaging, chat-first audit output, scanner and validation fixes, 
 
 ### Multi-harness support and packaging
 
-- Self-contained `skills/ph-privacy-audit/` directory with zero symlinks anywhere in the repository (`npx skills add isaiah76/ph-compliance-scanner`, plain `cp -r`, standalone CLI).
+- Self-contained `skills/ph-privacy-audit/` directory with zero symlinks anywhere in the repository (`npx skills add iceyio/ph-compliance-scanner`, plain `cp -r`, standalone CLI).
 - Native manifests for Antigravity (`.antigravity-plugin/plugin.json`) and Cursor (`.cursor-plugin/plugin.json`), explicit `agents` paths in `.claude-plugin/plugin.json`, and bundled `icon.jpg` across manifests.
 - Harness-agnostic `SKILL.md` and subagent prompts supporting Claude Code, Antigravity, OpenAI Codex, Cursor, GitHub Copilot, and OpenCode.
 - Standalone `tool_version` resolution from `SKILL.md` `metadata.version` (fallback to `.claude-plugin/plugin.json`).

@@ -7,7 +7,7 @@ Thanks for helping. This project maps code to privacy law, so accuracy matters m
 You need Python 3.9 or newer. There is nothing to install: the scripts use the standard library only.
 
 ```sh
-git clone https://github.com/isaiah76/ph-compliance-scanner.git
+git clone https://github.com/iceyio/ph-compliance-scanner.git
 cd ph-compliance-scanner
 python3 -m unittest                                           # tests, including the deterministic evals
 python3 skills/ph-privacy-audit/scripts/verify_citations.py   # every legal quote and banned wording

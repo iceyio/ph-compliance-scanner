@@ -5,7 +5,7 @@
 <h1>PH Compliance Scanner</h1>
 
 <p>
-  <a href="https://github.com/isaiah76/ph-compliance-scanner/actions/workflows/ci.yml"><img src="https://github.com/isaiah76/ph-compliance-scanner/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://github.com/iceyio/ph-compliance-scanner/actions/workflows/ci.yml"><img src="https://github.com/iceyio/ph-compliance-scanner/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <img src="https://img.shields.io/badge/python-3.9%2B-blue" alt="Python 3.9+">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-green" alt="Apache-2.0 License"></a>
   <img src="https://img.shields.io/badge/jurisdiction-Philippines%20(RA%2010173)-0038A8" alt="Jurisdiction: Philippines (RA 10173)">
@@ -22,27 +22,27 @@
 ### Universal (`npx skills`)
 
 ```bash
-npx skills add isaiah76/ph-compliance-scanner
+npx skills add iceyio/ph-compliance-scanner
 ```
 
 ### Claude Code plugin
 
 ```text
-/plugin marketplace add isaiah76/ph-compliance-scanner
+/plugin marketplace add iceyio/ph-compliance-scanner
 /plugin install ph-compliance-scanner-skill@ph-compliance-scanner
 ```
 
 ### Antigravity plugin
 
 ```bash
-git clone https://github.com/isaiah76/ph-compliance-scanner.git
+git clone https://github.com/iceyio/ph-compliance-scanner.git
 agy plugin install ./ph-compliance-scanner
 ```
 
 ### Manual skill copy
 
 ```bash
-git clone https://github.com/isaiah76/ph-compliance-scanner.git
+git clone https://github.com/iceyio/ph-compliance-scanner.git
 cp -r ph-compliance-scanner/skills/ph-privacy-audit ~/.agents/skills/
 ```
 
