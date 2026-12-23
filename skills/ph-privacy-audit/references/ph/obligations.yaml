@@ -558,3 +558,23 @@ obligations:
     question: "Has a privacy impact assessment been done for this system, and is it updated when features change?"
     drafting_impact: "none"
     notes: "The scan inventory can feed the PIA's data inventory (Sec. 5(A))."
+
+  - id: PH-DPA-ORG-005
+    status: approved
+    review: "2026-12-23 drafted with Claude Code and checked against the bundled text; maintainer review pending; not reviewed by a lawyer or DPO"
+    title: Display the NPC Seal of Registration once registered
+    category: organizational
+    detectability: organizational
+    legal_basis:
+      - instrument: NPC-CIRC-2022-04
+        section: "32"
+        anchor: regulations/npc-circular-2022-04.md#npc-circ-2022-04-sec-32
+        quote: "A PIC or PIP is also required to display the Seal of Registration in its main website, or at least the webpage specifically pertaining to the Philippines for global websites"
+      - instrument: NPC-CIRC-2022-04
+        section: "31"
+        anchor: regulations/npc-circular-2022-04.md#npc-circ-2022-04-sec-31
+        quote: "The Seal of Registration shall be valid for one (1) year from the date of issuance thereof."
+    applies_when: "The organization holds an NPC Certificate of Registration (see PH-DPA-ORG-002)."
+    question: "If your organization is registered with the NPC, is its current Seal of Registration shown on your main website, either on the privacy notice page or as a link that opens the privacy notice?"
+    drafting_impact: "If registered, the notice page shows the seal, or [[TO CONFIRM: NPC Seal of Registration]]."
+    notes: "Sec. 32 allows only those two placements online, and also requires the seal at the place of business. The certificate and seal each last one year, so an old seal can be out of date."
