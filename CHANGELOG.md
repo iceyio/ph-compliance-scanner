@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- New organizational question `PH-DPA-ORG-005`: whether a registered organization displays its current NPC Seal of Registration on its website (NPC Circular 2022-04, Sec. 31 and 32).
+
 ## 0.2.1 (2026-12-06)
 
 Concise, plain-English audit reports grouped directly by severity, with Limitations and disclaimer removed from generated reports.
